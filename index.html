@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KiosGamer - Layanan Top Up Resmi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand">
+                <img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785626/vjaempx88btzcecfzvon.jpg" alt="Garena" class="garena-logo">
+                <div class="brand-text">
+                    <span class="top-text">Top Up Resmi</span>
+                    <span class="bot-text">Garena</span>
+                </div>
+            </div>
+            <div class="user-menu"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785625/tuta7xolinkzwzwbrur8.jpg" class="avatar"></div>
+        </div>
+    </header>
+
+    <div class="banner-wrapper">
+        <div class="slider">
+            <div class="slide"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785623/zmy4rxtlbagybyi6qc1b.jpg" alt="Banner Utama"></div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        
+        <section class="game-selection">
+            <h2 class="section-title">Pilih Game</h2>
+            <div class="game-grid">
+                <div id="game-ff" class="game-item active" onclick="selectGame('ff', this)">
+                    <img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785845/reiacnfhmthmtjvcptzd.jpg" alt="Free Fire"><p>Free Fire</p>
+                </div>
+                <div id="game-delta" class="game-item" onclick="selectGame('delta', this)">
+                    <img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785628/pjhiokli6zwsxxtl4wnm.jpg" alt="Delta Force"><p>Delta Force</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785621/vjybfyk1wolkczxk7pbz.jpg"><p>HAIKYU!!</p></div>
+                <div class="game-item" onclick="selectGame('other', this)"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785620/puxgwachl0njn4rrwsaw.jpg"><p>Undawn</p></div>
+                <div class="game-item" onclick="selectGame('other', this)"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785436/rtxhc04gvxl9h2sxqyw0.png"><p>CODM</p></div>
+                <div class="game-item" onclick="selectGame('other', this)"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785430/ncqedrxlfanfifw2x6xt.jpg"><p>Garena AOV</p></div>
+                <div class="game-item" onclick="selectGame('other', this)"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785432/lmsyutxklwbtzb7p4dq5.jpg"><p>Speed Drifters</p></div>
+                <div class="game-item" onclick="selectGame('other', this)"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785434/wdddosplobetsgyyh3h4.png"><p>Shell Top Up</p></div>
+            </div>
+        </section>
+
+        <div id="content-ff" style="display: block;">
+            <section class="step-card">
+                <div class="step-header"><span class="step-number">1</span><h3 class="step-title">Login</h3></div>
+                <div class="step-body">
+                    <label style="font-size: 13px; font-weight: bold;">Player ID</label>
+                    <div class="input-group">
+                        <input type="text" placeholder="Isi Player ID disini" id="player-id">
+                        <button class="btn-cek" id="btn-cek-id" onclick="cekIdGame()">Cek ID</button>
+                    </div>
+                    <p id="nickname-display" style="font-size: 12px; font-weight: bold; margin-top: 5px; display: none;"></p>
+                </div>
+            </section>
+
+            <section class="step-card">
+                <div class="step-header"><span class="step-number">2</span><h3 class="step-title">Nominal Top-Up</h3></div>
+                
+                <div id="nominal-ff" class="nominal-container">
+                    <div class="nominal-grid">
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 1.000">💎 5</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 2.000">💎 12</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 8.000">💎 50</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 10.000">💎 70</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 20.000">💎 140</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 50.000">💎 355</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 100.000">💎 720</div>
+                    </div>
+                    <h4 style="font-size: 13px; margin: 15px 0 10px;">Penawaran Spesial FF</h4>
+                    <div class="special-grid">
+                        <div class="special-card" onclick="selectNominal(this)" data-price="Rp 30.000"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785299/rluvodyukze07pr5pikp.png"><p>Membership Mingguan ⓘ</p></div>
+                        <div class="special-card" onclick="selectNominal(this)" data-price="Rp 90.000"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785259/d11ntkackxsvwp2c1d7z.png"><p>Membership Bulanan ⓘ</p></div>
+                    <div class="special-card" onclick="selectNominal(this)" data-price="Rp 16.000"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785137/cjjncbrobmakh3sfabun.png"><p>Membership lite ⓘ</p></div>
+                    <div class="special-card" onclick="selectNominal(this)" data-price="Rp 45.000"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785222/lbi0tva9xed1asw7g1d2.webp"><p>BP CARD ⓘ</p></div>
+                    </div>
+                </div>
+
+                <div id="nominal-delta" class="nominal-container" style="display: none;">
+                    <div class="nominal-grid">
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 4.000">🪙 18</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 13.000">🪙 60</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 65.000">🪙 300</div>
+                    </div>
+                    <h4 style="font-size: 13px; margin: 15px 0 10px;">Penawaran Spesial Delta</h4>
+                    <div class="special-grid">
+                        <div class="special-card" onclick="selectNominal(this)" data-price="Rp 35.000"><img src="Asset/morphosis-box.png"><p>Morphosis Supplies ⓘ</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-card">
+                <div class="step-header"><span class="step-number">3</span><h3 class="step-title">Metode Pembayaran</h3></div>
+                <div class="payment-grid">
+                    <div class="payment-item" onclick="selectPayment(this)"><img src="Asset/logo-qris.png" alt="QRIS"><span class="price-display">Pilih Nominal</span></div>
+                    <div class="payment-item" onclick="selectPayment(this)"><img src="Asset/logo-dana.png" alt="DANA"><span class="price-display">Pilih Nominal</span></div>
+                </div>
+                <button class="btn-buy-now" type="button" onclick="processOrder()">Beli Sekarang</button>
+            </section>
+        </div>
+    </main>
+
+    <div id="paymentModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header-kios"><button class="btn-kembali" onclick="closeModal()">Kembali</button><div id="timer-display" class="timer-box">05:00</div></div>
+            <div class="modal-body-kios">
+                <div class="game-info-header"><img src="Asset/game-ff.png" class="mini-icon-game"><h2 id="modal-game-name">Free Fire</h2></div>
+                <div class="detail-list">
+                    <div class="detail-row"><span>Nominal</span><span id="modal-nominal">-</span></div>
+                    <div class="detail-row"><span>Harga</span><span id="modal-harga">-</span></div>
+                    <div class="detail-row"><span>Metode</span><span id="modal-metode">-</span></div>
+                    <div class="detail-row border-bot"><span>ID Player</span><span id="modal-akun">-</span></div>
+                </div>
+                <div id="transfer-instruction" style="display: none; text-align: center; margin-top: 15px;">
+                    <div id="qris-box" style="display: none;"><img src="https://res.cloudinary.com/db7r7c4e5/image/upload/v1776785303/hxrwpnq7ho2wcw1rt32b.jpg" style="width: 200px;"></div>
+                    <div id="dana-box" style="display: none;"><h2 style="color: #007bff;">0895351749692</h2><p>A/N Nurhayati</p></div>
+                </div>
+                <button id="btn-main-action" class="btn-lanjut" onclick="showTransferStep()">Lanjutkan</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
